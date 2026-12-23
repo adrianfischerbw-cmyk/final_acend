@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://deramo7v5rck2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1n46c"]
+albedo_color = Color(0.6202532, 0.03050486, 0.272379, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4xowi"]
+material = SubResource("StandardMaterial3D_1n46c")
+
+[node name="Node3D" type="Node3D" unique_id=1930563135]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1982789505]
+mesh = SubResource("BoxMesh_4xowi")
